@@ -13,8 +13,7 @@ Keyboard shortcuts:
 
 # Standard library and Textual TUI framework imports; exits early if textual is missing
 from __future__ import annotations
-from turtle import pos
-from typing import List, Tuple, Dict
+from typing import Tuple, Dict
 import sys
 
 try:
