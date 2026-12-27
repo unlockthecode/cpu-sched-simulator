@@ -1,5 +1,12 @@
 # CPU Scheduling Simulator (TUI)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/Textual-TUI%20framework-00695C?style=flat-square" alt="Textual">
+  <img src="https://img.shields.io/badge/Algorithms-7-informational?style=flat-square" alt="7 scheduling algorithms">
+  <img src="https://img.shields.io/badge/Interface-TUI-informational?style=flat-square" alt="Terminal UI">
+</p>
+
 A terminal user interface for visualising **CPU scheduling algorithms**: enter a process set, pick an algorithm, and get a colour-coded Gantt chart plus a full waiting-time / turnaround-time results table. Built in Python with the [Textual](https://textual.textualize.io/) framework and a green-on-black terminal theme.
 
 All seven scheduling algorithms are implemented from scratch — no simulation library — so the scheduling logic itself is readable and auditable.
